@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashutosh Salunkhe — Java Backend Developer</title>
+  <meta name="description"
+    content="Minimalistic portfolio of Ashutosh Salunkhe — AI-powered Java backend developer building distributed microservices, SaaS products, and developer tools." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a href="#projects" class="skip-link">Skip to projects</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark">Ashutosh Salunkhe</a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle light or dark theme"
+          title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16"
+            height="16">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16"
+            height="16">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Minimal Hero -->
+    <section class="intro">
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <p class="role">AI-Powered Java Backend Developer</p>
+          <h1>Building secure, distributed backends and shipping real products.</h1>
+          <p class="bio">
+            Launched <strong>SolarPredictAI</strong> (100+ users, early revenue) and built the <strong>LingoBird</strong> application (300+ users).
+            Focused on Java 21, Spring Boot microservices, event-driven architecture, and AI integrations. 300+ DSA problems solved.
+          </p>
+          <div class="links-row">
+            <a href="https://github.com/ASHUTOSH-SALUNKHE" target="_blank" rel="noopener" class="pill-link primary">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/ashutosh-salunkhe-1a8682373" target="_blank" rel="noopener" class="pill-link">LinkedIn ↗</a>
+            <a href="mailto:ashutoshsalunkhe2004@gmail.com" class="pill-link">Email</a>
+            <button id="copy-email" type="button" class="pill-link ghost">Copy email</button>
+          </div>
+        </div>
+        <div class="intro-photo-wrap">
+          <img
+            src="assets/portrait.jpg"
+            alt="Portrait of Ashutosh Salunkhe"
+            class="intro-photo"
+            width="220"
+            height="220"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects (Primary Focus) -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>Selected Projects</h2>
+        <div class="filters" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All <span
+              id="count-all"></span></button>
+          <button class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend &amp;
+            Microservices</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; SaaS</button>
+          <button class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools &amp;
+            Full-Stack</button>
+        </div>
+      </div>
+
+      <div id="featured-grid" class="featured-grid"></div>
+      <div id="more-grid" class="more-grid"></div>
+
+      <p class="repos-note">
+        Showing 8 selected projects curated from 31 public repositories.
+        <a href="https://github.com/ASHUTOSH-SALUNKHE?tab=repositories" target="_blank" rel="noopener">Browse all
+          repositories on GitHub ↗</a>
+      </p>
+    </section>
+
+    <!-- Compact Experience -->
+    <section id="experience" class="section">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+        <article class="timeline-row">
+          <span class="timeline-date">Aug 2025 — Sep 2026</span>
+          <div>
+            <h3>SolarPredictAI <span class="muted">· Founder &amp; Java Backend Developer</span></h3>
+            <p>Built and monetized an AI solar feasibility SaaS (100+ users, INR 3,000+ revenue) with Spring Boot, JWT
+              refresh token rotation, Redis Lua token-bucket rate limiting, PostgreSQL, MongoDB, Flyway, Docker, and
+              Google Gemini AI.</p>
+          </div>
+        </article>
+        <article class="timeline-row">
+          <span class="timeline-date">Feb 2026 — Oct 2026</span>
+          <div>
+            <h3>Kiran Academy, Pune <span class="muted">· Trainee</span></h3>
+            <p>Completed industrial training focused on software development and contributed to an industrial project
+              with an engineering team.</p>
+          </div>
+        </article>
+        <article class="timeline-row">
+          <span class="timeline-date">Feb 2025 — May 2025</span>
+          <div>
+            <h3>Noble IT Solutions, Sangli <span class="muted">· Intern</span></h3>
+            <p>Built a school examination form-filling website used by 500+ students (MongoDB, Express.js, React.js,
+              Node.js) and resolved 10+ production bugs.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Minimal About: Stack, Achievements, Education -->
+    <section id="about" class="section">
+      <h2 class="section-title">Stack &amp; Highlights</h2>
+      <div class="about-grid">
+        <div class="about-block">
+          <h3>Core Stack</h3>
+          <div class="tag-cloud">
+            <span>Java 21</span><span>Spring Boot</span><span>Spring Security</span><span>Spring Cloud Gateway</span>
+            <span>Eureka</span><span>Resilience4j</span><span>Apache Kafka</span><span>WebSocket / STOMP</span>
+            <span>Cassandra</span><span>PostgreSQL</span><span>Redis</span><span>MongoDB</span><span>MySQL</span>
+            <span>Hibernate / JPA</span><span>Flyway</span><span>Docker</span><span>GitHub Actions</span>
+            <span>OpenTelemetry</span><span>Prometheus</span><span>Grafana</span>
+            <span>React.js</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Gemini AI</span>
+          </div>
+        </div>
+        <div class="about-block">
+          <h3>Achievements</h3>
+          <ul class="clean-list">
+            <li>Best UI/UX Website Design Award for SolarPredictAI (Technical Paper Presentation)</li>
+            <li>Best Backend Design Award — Inter-College Java Development Competition</li>
+            <li>Third Place — College-Level Coding Competition</li>
+            <li>300+ Data Structures &amp; Algorithms problems solved in Java</li>
+          </ul>
+          <h3 class="mt">Education</h3>
+          <ul class="clean-list">
+            <li><strong>B.Tech Electrical Engineering</strong> · ADCET, Ashta (2022–2025) · 7.77/10</li>
+            <li><strong>Diploma Electrical Engineering</strong> · WCE, Sangli (2019–2022) · 82%</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Ashutosh Salunkhe</strong>
+        <span class="muted"> · +91 9579735789 · ashutoshsalunkhe2004@gmail.com</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/ASHUTOSH-SALUNKHE" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/ashutosh-salunkhe-1a8682373" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:ashutoshsalunkhe2004@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Drawer -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-top">
+        <span id="modal-meta" class="meta-label"></span>
+        <button id="modal-close" type="button" class="close-btn" aria-label="Close project details">✕</button>
+      </div>
+      <h2 id="modal-title"></h2>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div id="modal-metric" class="modal-metric" hidden></div>
+      <h3 class="modal-sub">Key Highlights</h3>
+      <ul id="modal-highlights" class="clean-list"></ul>
+      <h3 class="modal-sub">Technologies</h3>
+      <div id="modal-tags" class="tag-cloud"></div>
+      <div id="modal-actions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
