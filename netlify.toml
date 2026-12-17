@@ -1,3 +1,6 @@
 [build]
-  command = ""
-  publish = "."
+  command = "mkdir -p dist && cp -r index.html styles.css projects.js app.js favicon.svg assets dist/"
+  publish = "dist"
+
+[build.environment]
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
